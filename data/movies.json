@@ -1,0 +1,7 @@
+[
+    { "title": "Big Buck Bunny", "artist": "Blender Foundation", "album": "Open Movies", "year": 2008, "duration": "9:56", "genre": "Animation", "type": "video" },
+    { "title": "Elephant Dream", "artist": "Blender Foundation", "album": "Open Movies", "year": 2006, "duration": "10:54", "genre": "Animation", "type": "video" },
+    { "title": "Tears of Steel", "artist": "Blender Foundation", "album": "Open Movies", "year": 2012, "duration": "12:14", "genre": "Sci-Fi", "type": "video" },
+    { "title": "Cosmos Laundromat", "artist": "Blender Foundation", "album": "Open Movies", "year": 2015, "duration": "12:10", "genre": "Fantasy", "type": "video" },
+    { "title": "Sintel", "artist": "Blender Foundation", "album": "Open Movies", "year": 2010, "duration": "14:48", "genre": "Fantasy", "type": "video" }
+]

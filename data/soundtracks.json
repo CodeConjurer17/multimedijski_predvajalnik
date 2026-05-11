@@ -1,0 +1,7 @@
+[
+    { "title": "Interstellar Theme", "artist": "Hans Zimmer", "album": "Interstellar OST", "year": 2014, "duration": "4:25", "genre": "Soundtrack", "type": "audio" },
+    { "title": "Time", "artist": "Hans Zimmer", "album": "Inception OST", "year": 2010, "duration": "4:35", "genre": "Soundtrack", "type": "audio" },
+    { "title": "He's a Pirate", "artist": "Hans Zimmer", "album": "Pirates of the Caribbean OST", "year": 2003, "duration": "2:37", "genre": "Soundtrack", "type": "audio" },
+    { "title": "Dark Knight Theme", "artist": "Hans Zimmer", "album": "The Dark Knight OST", "year": 2008, "duration": "5:08", "genre": "Soundtrack", "type": "audio" },
+    { "title": "Cornfield Chase", "artist": "Hans Zimmer", "album": "Interstellar OST", "year": 2014, "duration": "2:06", "genre": "Soundtrack", "type": "audio" }
+]
